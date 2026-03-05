@@ -1,0 +1,25 @@
+# PharmaIntelligence – Python dependencies
+#
+# Install all dependencies with:
+#     pip install -r requirements.txt
+#
+# Core ingestion dependencies
+pypdf>=4.0.0          # PDF text extraction (pure-Python, no external binaries)
+python-docx>=1.1.0    # DOCX text extraction
+
+# Embedding and indexing dependencies
+numpy>=1.26.0                 # Numerical arrays (used throughout indexing layer)
+sentence-transformers>=3.0.0  # Offline dense embeddings (all-MiniLM-L6-v2 default)
+faiss-cpu>=1.8.0              # Local vector index (pure-CPU build, no GPU required)
+
+# Answer generation dependencies
+ollama>=0.3.0                 # Local LLM runtime (requires Ollama server: https://ollama.com)
+                              # Recommended models: mistral, gemma3:4b, llama3.2, phi3
+
+# Web API and UI server dependencies
+fastapi>=0.111.0       # FastAPI web framework for the research API
+uvicorn>=0.29.0        # ASGI server for FastAPI
+python-multipart>=0.0.9  # Required by FastAPI for form/file handling
+
+# Development / testing utilities (optional but recommended)
+pytest>=8.0.0         # Unit testing

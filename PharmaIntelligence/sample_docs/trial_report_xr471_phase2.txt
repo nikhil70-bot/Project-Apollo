@@ -1,0 +1,46 @@
+Phase 2 Clinical Trial Report – Drug Compound XR-471
+=====================================================
+
+Trial ID       : CT-2024-XR471-P2
+Phase          : 2
+Sponsor        : PharmaIntelligence Research Division
+Date Completed : November 2024
+
+1. Executive Summary
+--------------------
+The Phase 2 trial of XR-471 enrolled 240 patients across four sites over
+a period of 18 months.  The primary endpoint – a 40% reduction in symptom
+severity score at week 12 – was met in 67% of the treatment arm versus
+31% in the placebo arm (p < 0.001).
+
+2. Adverse Events
+-----------------
+A total of 58 adverse events were recorded across the trial cohort.
+The most common events were mild nausea (12%), headache (9%), and fatigue
+(7%).  Two serious adverse events (SAEs) were reported: one case of
+elevated liver enzymes (Grade 3) and one case of cardiac arrhythmia
+(Grade 2).  Both SAEs resolved without sequelae following dose reduction.
+No deaths were attributable to the study drug.
+
+3. Pharmacokinetics
+-------------------
+XR-471 demonstrated a half-life of approximately 14 hours in the study
+population, consistent with once-daily dosing.  Steady-state plasma
+concentrations were reached within 5 days for 95% of participants.
+No significant accumulation was observed at the 50 mg dose level.
+
+4. Efficacy by Subgroup
+-----------------------
+Response rates were consistent across age groups (18-44, 45-64, 65+).
+Female participants showed a modest but non-significant higher response
+rate (71%) compared to male participants (63%).  Patients with baseline
+severe disease showed lower response rates (54%) compared to moderate
+baseline disease (74%), suggesting dose optimisation may be warranted
+for severe cases.
+
+5. Conclusions
+--------------
+XR-471 at the 50 mg once-daily dose demonstrated statistically significant
+and clinically meaningful efficacy in the target indication.  The safety
+profile was acceptable for Phase 3 advancement.  A Phase 3 programme
+enrolling 1,200 patients across eight countries is planned for Q2 2025.

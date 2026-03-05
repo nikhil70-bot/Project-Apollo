@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PharmaIntelligence &mdash; Research Platform</title>
+  <link rel="stylesheet" href="/ui/css/main.css" />
+</head>
+<body>
+
+  <!-- ================================================================
+       App shell
+       ================================================================ -->
+  <div id="app">
+
+    <!-- Header -------------------------------------------------------- -->
+    <header class="app-header">
+      <div class="app-header__brand">
+        <span class="app-header__wordmark">PharmaIntelligence</span>
+        <span class="app-header__tagline">Document Research Platform</span>
+      </div>
+      <div class="app-header__meta" id="header-status">
+        <span class="status-dot status-dot--idle" id="status-dot"></span>
+        <span class="status-label" id="status-label">Initialising&hellip;</span>
+      </div>
+    </header>
+
+    <!-- Query bar ----------------------------------------------------- -->
+    <section class="query-section" id="query-section" aria-label="Query input">
+      <!-- QueryBar component mounts here -->
+    </section>
+
+    <!-- Middle row: Answer + Evidence --------------------------------- -->
+    <div class="workspace-row workspace-row--middle">
+
+      <section class="workspace-panel" id="answer-section" aria-label="Answer">
+        <div class="panel-header">
+          <span class="panel-header__title">Analysis</span>
+          <span class="panel-header__subtitle" id="answer-meta"></span>
+        </div>
+        <div class="panel-body" id="answer-body">
+          <!-- AnswerPanel component mounts here -->
+        </div>
+      </section>
+
+      <section class="workspace-panel" id="evidence-section" aria-label="Evidence">
+        <div class="panel-header">
+          <span class="panel-header__title">Retrieved Evidence</span>
+          <span class="panel-header__subtitle" id="evidence-meta"></span>
+        </div>
+        <div class="panel-body" id="evidence-body">
+          <!-- EvidencePanel component mounts here -->
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Bottom row: Document Explorer + Source Viewer ----------------- -->
+    <div class="workspace-row workspace-row--bottom">
+
+      <section class="workspace-panel" id="explorer-section" aria-label="Document explorer">
+        <div class="panel-header">
+          <span class="panel-header__title">Document Index</span>
+          <span class="panel-header__subtitle" id="explorer-meta"></span>
+        </div>
+        <div class="panel-body" id="explorer-body">
+          <!-- DocumentExplorer component mounts here -->
+        </div>
+      </section>
+
+      <section class="workspace-panel" id="viewer-section" aria-label="Source viewer">
+        <div class="panel-header">
+          <span class="panel-header__title">Source Document</span>
+          <span class="panel-header__subtitle" id="viewer-meta"></span>
+        </div>
+        <div class="panel-body" id="viewer-body">
+          <!-- SourceViewer component mounts here -->
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Status bar + diagnostics --------------------------------------- -->
+    <footer class="app-footer">
+
+      <!-- Row 1: live status ------------------------------------------ -->
+      <div class="app-footer__status-row">
+        <span id="footer-message">Ready</span>
+        <span class="app-footer__right">
+          Model: <strong id="footer-model">&mdash;</strong>
+          &nbsp;&bull;&nbsp;
+          Index: <strong id="footer-index">&mdash;</strong> chunks
+        </span>
+      </div>
+
+      <!-- Row 2: query diagnostics (hidden until first query) ---------- -->
+      <div class="app-footer__diag-row" id="diag-row" hidden>
+        <span class="diag-label">Last query</span>
+        <span class="diag-divider" aria-hidden="true"></span>
+        <span class="diag-item">
+          <span class="diag-item__key">Model</span>
+          <span class="diag-item__val" id="diag-model">&mdash;</span>
+        </span>
+        <span class="diag-item">
+          <span class="diag-item__key">Chunks retrieved</span>
+          <span class="diag-item__val" id="diag-chunks">&mdash;</span>
+        </span>
+        <span class="diag-item">
+          <span class="diag-item__key">Latency</span>
+          <span class="diag-item__val" id="diag-latency">&mdash;</span>
+        </span>
+        <span class="diag-item">
+          <span class="diag-item__key">Avg similarity</span>
+          <span class="diag-item__val" id="diag-avgscore">&mdash;</span>
+        </span>
+      </div>
+
+    </footer>
+
+  </div><!-- /#app -->
+
+  <!-- Entry point (ES module) -->
+  <script type="module" src="/ui/js/app.js"></script>
+
+</body>
+</html>
